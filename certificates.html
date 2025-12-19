@@ -1,0 +1,588 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Certificates | Riya Garg</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.4/css/lightbox.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <a href="index.html">Riya Garg</a>
+            </div>
+            <div class="nav-menu">
+                <a href="index.html">Home</a>
+                <a href="projects.html">Projects</a>
+                <a href="certificates.html" class="active">Certificates</a>
+                <a href="index.html#contact">Contact</a>
+            </div>
+            <button class="nav-toggle">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Certificates Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>My Certificates & Achievements</h1>
+            <p>A comprehensive collection of my certifications, hackathon participations, and achievements</p>
+            <div class="page-stats">
+                <div class="stat-item">
+                    <span class="stat-number">15+</span>
+                    <span class="stat-label">Total Certificates</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">10+</span>
+                    <span class="stat-label">Hackathons</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">4+</span>
+                    <span class="stat-label">Online Courses</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certificates Filter -->
+    <section class="certificates-filter">
+        <div class="container">
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">All Certificates</button>
+                <button class="filter-btn" data-filter="course">Online Courses</button>
+                <button class="filter-btn" data-filter="hackathon">Hackathons</button>
+                <button class="filter-btn" data-filter="web">Web Development</button>
+                <button class="filter-btn" data-filter="data">Data Science</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certificates Gallery -->
+    <section class="certificates-gallery">
+        <div class="container">
+            <div class="gallery-grid">
+                <!-- Certificate 1: Web Design (WD) -->
+                <div class="gallery-item" data-category="web">
+                    <div class="certificate-card full">
+                        <div class="certificate-img">
+                            <img src="assets/certificates/WEB DEVELOPMENT .jpeg" alt="Web Design Certification">
+                            <div class="certificate-overlay">
+                                <a href="assets/certificates/WEB DEVELOPMENT .jpeg" data-lightbox="certificates" data-title="Web Design (WD) - NURCLM - Grade A (84%)">
+                                    <i class="fas fa-search-plus"></i>
+                                </a>
+                                <a href="assets/certificates/WEB DEVELOPMENT .jpeg" download class="certificate-download">
+                                    <i class="fas fa-download"></i>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="certificate-info">
+                            <h3>Web Design (WD)</h3>
+                            <p class="certificate-org">National Urban Rural Computer Literacy Mission (NURCLM)</p>
+                            <p class="certificate-desc">Professional certification in Web Design covering HTML, CSS, JavaScript, and web development fundamentals with Grade A (84%).</p>
+                            <div class="certificate-meta">
+                                <span class="certificate-grade"><i class="fas fa-star"></i> Grade A (84%)</span>
+                                <span class="certificate-date"><i class="far fa-calendar"></i> July 2024</span>
+                            </div>
+                            <div class="certificate-tags">
+                                <span class="tag">HTML</span>
+                                <span class="tag">CSS</span>
+                                <span class="tag">JavaScript</span>
+                                <span class="tag">Web Design</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Certificate 2: HTML, CSS, JS Course -->
+                <div class="gallery-item" data-category="course">
+                    <div class="certificate-card full">
+                        <div class="certificate-img">
+                            <img src="assets/certificates/HTML, CSS, and JavaScript for Web Developers.png" alt="Coursera Certification">
+                            <div class="certificate-overlay">
+                                <a href="assets/certificates/HTML, CSS, and JavaScript for Web Developers.png" data-lightbox="certificates" data-title="HTML, CSS, and JavaScript for Web Developers - Johns Hopkins University (Coursera)">
+                                    <i class="fas fa-search-plus"></i>
+                                </a>
+                                <a href="assets/certificates/HTML, CSS, and JavaScript for Web Developers.png" download class="certificate-download">
+                                    <i class="fas fa-download"></i>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="certificate-info">
+                            <h3>HTML, CSS & JavaScript</h3>
+                            <p class="certificate-org">Johns Hopkins University (Coursera)</p>
+                            <p class="certificate-desc">Comprehensive course covering modern web development with HTML5, CSS3, and JavaScript ES6+.</p>
+                            <div class="certificate-meta">
+                                <span class="certificate-grade"><i class="fas fa-award"></i> Course Completion</span>
+                                <span class="certificate-date"><i class="far fa-calendar"></i> 2024</span>
+                            </div>
+                            <div class="certificate-tags">
+                                <span class="tag">HTML5</span>
+                                <span class="tag">CSS3</span>
+                                <span class="tag">JavaScript</span>
+                                <span class="tag">Frontend</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Certificate 3: Exploratory Data Analysis with R -->
+                <div class="gallery-item" data-category="data">
+                    <div class="certificate-card full">
+                        <div class="certificate-img">
+                            <img src="assets/certificates/Exploratory Data Analysis using R.png" alt="Infosys R Certification">
+                            <div class="certificate-overlay">
+                                <a href="assets/certificates/Exploratory Data Analysis using R.png" data-lightbox="certificates" data-title="Exploratory Data Analysis using R - Infosys Springboard">
+                                    <i class="fas fa-search-plus"></i>
+                                </a>
+                                <a href="assets/certificates/Exploratory Data Analysis using R.png" download class="certificate-download">
+                                    <i class="fas fa-download"></i>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="certificate-info">
+                            <h3>Data Analysis with R</h3>
+                            <p class="certificate-org">Infosys Springboard</p>
+                            <p class="certificate-desc">Course on exploratory data analysis, statistical computing, and data visualization using R programming language.</p>
+                            <div class="certificate-meta">
+                                <span class="certificate-grade"><i class="fas fa-award"></i> Course Completion</span>
+                                <span class="certificate-date"><i class="far fa-calendar"></i> July 2025</span>
+                            </div>
+                            <div class="certificate-tags">
+                                <span class="tag">R Programming</span>
+                                <span class="tag">Data Analysis</span>
+                                <span class="tag">Statistics</span>
+                                <span class="tag">Visualization</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Certificate 4: Mathematics for Machine Learning -->
+                <div class="gallery-item" data-category="course">
+                    <div class="certificate-card full">
+                        <div class="certificate-img">
+                            <img src="assets/certificates/Mathematics for Machine Learning.png" alt="Mathematics for ML Certification">
+                            <div class="certificate-overlay">
+                                <a href="assets/certificates/Mathematics for Machine Learning.png" data-lightbox="certificates" data-title="Mathematics for Machine Learning: Linear Algebra - Imperial College London (Coursera)">
+                                    <i class="fas fa-search-plus"></i>
+                                </a>
+                                <a href="assets/certificates/Mathematics for Machine Learning.png" download class="certificate-download">
+                                    <i class="fas fa-download"></i>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="certificate-info">
+                            <h3>Mathematics for ML</h3>
+                            <p class="certificate-org">Imperial College London (Coursera)</p>
+                            <p class="certificate-desc">Fundamental mathematics for machine learning, focusing on linear algebra concepts and applications.</p>
+                            <div class="certificate-meta">
+                                <span class="certificate-grade"><i class="fas fa-award"></i> Course Completion</span>
+                                <span class="certificate-date"><i class="far fa-calendar"></i> Nov 2025</span>
+                            </div>
+                            <div class="certificate-tags">
+                                <span class="tag">Mathematics</span>
+                                <span class="tag">Machine Learning</span>
+                                <span class="tag">Linear Algebra</span>
+                                <span class="tag">AI</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Certificate 5: HackwithChandigarh 2.0 -->
+                <div class="gallery-item" data-category="hackathon">
+                    <div class="certificate-card full">
+                        <div class="certificate-img">
+                            <img src="assets/certificates/hack with chandigarh.png" alt="HackwithChandigarh 2.0">
+                            <div class="certificate-overlay">
+                                <a href="assets/certificates/hack with chandigarh.png" data-lightbox="certificates" data-title="HackwithChandigarh 2.0 - Chandigarh University">
+                                    <i class="fas fa-search-plus"></i>
+                                </a>
+                                <a href="assets/certificates/hack with chandigarh.png" download class="certificate-download">
+                                    <i class="fas fa-download"></i>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="certificate-info">
+                            <h3>HackwithChandigarh 2.0</h3>
+                            <p class="certificate-org">Chandigarh University</p>
+                            <p class="certificate-desc">Participation in national-level hackathon organized by University Institute of Engineering, Chandigarh University.</p>
+                            <div class="certificate-meta">
+                                <span class="certificate-grade"><i class="fas fa-trophy"></i> Participation</span>
+                                <span class="certificate-date"><i class="far fa-calendar"></i> 2024</span>
+                            </div>
+                            <div class="certificate-tags">
+                                <span class="tag">Hackathon</span>
+                                <span class="tag">Team CodeWave</span>
+                                <span class="tag">National Level</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Certificate 6: Adobe India Hackathon -->
+                <div class="gallery-item" data-category="hackathon">
+                    <div class="certificate-card full">
+                        <div class="certificate-img">
+                            <img src="assets/certificates/Adobe India.png" alt="Adobe India Hackathon">
+                            <div class="certificate-overlay">
+                                <a href="assets/certificates/Adobe India.png" data-lightbox="certificates" data-title="Adobe India Hackathon - Round 1 Participant">
+                                    <i class="fas fa-search-plus"></i>
+                                </a>
+                                <a href="assets/certificates/Adobe India.png" download class="certificate-download">
+                                    <i class="fas fa-download"></i>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="certificate-info">
+                            <h3>Adobe India Hackathon</h3>
+                            <p class="certificate-org">Adobe</p>
+                            <p class="certificate-desc">Participated in Round 1 (Online MCQ Assessment + Coding) of Adobe India Hackathon as Team DR.</p>
+                            <div class="certificate-meta">
+                                <span class="certificate-grade"><i class="fas fa-trophy"></i> Round 1 Qualifier</span>
+                                <span class="certificate-date"><i class="far fa-calendar"></i> 2024</span>
+                            </div>
+                            <div class="certificate-tags">
+                                <span class="tag">Adobe</span>
+                                <span class="tag">Hackathon</span>
+                                <span class="tag">Team DR</span>
+                                <span class="tag">Coding Challenge</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Certificate 7: HackShastra -->
+                <div class="gallery-item" data-category="hackathon">
+                    <div class="certificate-card full">
+                        <div class="certificate-img">
+                            <img src="assets/certificates/hackshastra.png" alt="HackShastra Certificate">
+                            <div class="certificate-overlay">
+                                <a href="assets/certificates/hackshastra.png" data-lightbox="certificates" data-title="HackShastra - Team CodeWave">
+                                    <i class="fas fa-search-plus"></i>
+                                </a>
+                                <a href="assets/certificates/hackshastra.png" download class="certificate-download">
+                                    <i class="fas fa-download"></i>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="certificate-info">
+                            <h3>HackShastra</h3>
+                            <p class="certificate-org">HackShastra Organizers</p>
+                            <p class="certificate-desc">Participation certificate for HackShastra hackathon as a member of Team CodeWave.</p>
+                            <div class="certificate-meta">
+                                <span class="certificate-grade"><i class="fas fa-trophy"></i> Participation</span>
+                                <span class="certificate-date"><i class="far fa-calendar"></i> 2024</span>
+                            </div>
+                            <div class="certificate-tags">
+                                <span class="tag">Hackathon</span>
+                                <span class="tag">Team CodeWave</span>
+                                <span class="tag">Coding</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Certificate 8: DEVSPRINT 1 -->
+                <div class="gallery-item" data-category="hackathon">
+                    <div class="certificate-card full">
+                        <div class="certificate-img">
+                            <img src="assets/certificates/DEV-sprint 1 at Chandigarh University.png" alt="DEVSPRINT 1 Certificate">
+                            <div class="certificate-overlay">
+                                <a href="assets/certificates/DEV-sprint 1 at Chandigarh University.png" data-lightbox="certificates" data-title="DEVSPRINT 1 - Gravity Coders, Chandigarh University">
+                                    <i class="fas fa-search-plus"></i>
+                                </a>
+                                <a href="assets/certificates/DEV-sprint 1 at Chandigarh University.png" download class="certificate-download">
+                                    <i class="fas fa-download"></i>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="certificate-info">
+                            <h3>DEVSPRINT 1</h3>
+                            <p class="certificate-org">Gravity Coders, Chandigarh University</p>
+                            <p class="certificate-desc">Participation in DEVSPRINT 1 coding challenge organized by Gravity Coders at Chandigarh University.</p>
+                            <div class="certificate-meta">
+                                <span class="certificate-grade"><i class="fas fa-trophy"></i> Participation</span>
+                                <span class="certificate-date"><i class="far fa-calendar"></i> Mar 2025</span>
+                            </div>
+                            <div class="certificate-tags">
+                                <span class="tag">Coding Challenge</span>
+                                <span class="tag">University Event</span>
+                                <span class="tag">Gravity Coders</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Certificate 9: Idea Hack 1.0 -->
+                <div class="gallery-item" data-category="hackathon">
+                    <div class="certificate-card full">
+                        <div class="certificate-img">
+                            <img src="assets/certificates/idea hack.png" alt="Idea Hack 1.0">
+                            <div class="certificate-overlay">
+                                <a href="assets/certificates/idea hack.png" data-lightbox="certificates" data-title="Idea Hack 1.0 - IdeaHub Networks">
+                                    <i class="fas fa-search-plus"></i>
+                                </a>
+                                <a href="assets/certificates/idea hack.png" download class="certificate-download">
+                                    <i class="fas fa-download"></i>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="certificate-info">
+                            <h3>Idea Hack 1.0</h3>
+                            <p class="certificate-org">IDEAHUB NETWORKS</p>
+                            <p class="certificate-desc">Certificate of Appreciation for participation in Idea Hack 1.0 organized by IdeaHub Networks in collaboration with Task FX powered by Unstop.</p>
+                            <div class="certificate-meta">
+                                <span class="certificate-grade"><i class="fas fa-trophy"></i> Appreciation</span>
+                                <span class="certificate-date"><i class="far fa-calendar"></i> Nov 2025</span>
+                            </div>
+                            <div class="certificate-tags">
+                                <span class="tag">Hackathon</span>
+                                <span class="tag">Team CodeWave</span>
+                                <span class="tag">Innovation</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Certificate 10: Codequezt #21 -->
+                <div class="gallery-item" data-category="hackathon">
+                    <div class="certificate-card full">
+                        <div class="certificate-img">
+                            <img src="assets/certificates/21 Coding Challenge hosted by Naukri Campus.png" alt="Codequezt #21">
+                            <div class="certificate-overlay">
+                                <a href="assets/certificates/21 Coding Challenge hosted by Naukri Campus.png" data-lightbox="certificates" data-title="Codequezt #21 Coding Challenge - Naukri Campus">
+                                    <i class="fas fa-search-plus"></i>
+                                </a>
+                                <a href="assets/certificates/21 Coding Challenge hosted by Naukri Campus.png" download class="certificate-download">
+                                    <i class="fas fa-download"></i>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="certificate-info">
+                            <h3>Codequezt #21</h3>
+                            <p class="certificate-org">Naukri Campus</p>
+                            <p class="certificate-desc">Certificate of Participation in Codequezt #21 Coding Challenge hosted by Naukri Campus with exceptional dedication.</p>
+                            <div class="certificate-meta">
+                                <span class="certificate-grade"><i class="fas fa-trophy"></i> Participation</span>
+                                <span class="certificate-date"><i class="far fa-calendar"></i> July 2025</span>
+                            </div>
+                            <div class="certificate-tags">
+                                <span class="tag">Coding Challenge</span>
+                                <span class="tag">Naukri Campus</span>
+                                <span class="tag">Problem Solving</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Certificate 11: Hack O Spider -->
+                <div class="gallery-item" data-category="hackathon">
+                    <div class="certificate-card full">
+                        <div class="certificate-img">
+                            <img src="assets/certificates/hack o spider.png" alt="Hack O Spider">
+                            <div class="certificate-overlay">
+                                <a href="assets/certificates/hack o spider.png" data-lightbox="certificates" data-title="Hack O Spider - Vishveshwarya Group of Institutions">
+                                    <i class="fas fa-search-plus"></i>
+                                </a>
+                                <a href="assets/certificates/hack o spider.png" download class="certificate-download">
+                                    <i class="fas fa-download"></i>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="certificate-info">
+                            <h3>Hack O Spider</h3>
+                            <p class="certificate-org">Vishveshwarya Group of Institutions</p>
+                            <p class="certificate-desc">Participation in Hack O Spider hackathon organized by Vishveshwarya Group of Institutions, Greater Noida.</p>
+                            <div class="certificate-meta">
+                                <span class="certificate-grade"><i class="fas fa-trophy"></i> Participation</span>
+                                <span class="certificate-date"><i class="far fa-calendar"></i> 2024</span>
+                            </div>
+                            <div class="certificate-tags">
+                                <span class="tag">Hackathon</span>
+                                <span class="tag">VGI</span>
+                                <span class="tag">Greater Noida</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Certificate 12: Pitch Perfect 2025 -->
+                <div class="gallery-item" data-category="hackathon">
+                    <div class="certificate-card full">
+                        <div class="certificate-img">
+                            <img src="assets/certificates/pitch perfect.png" alt="Pitch Perfect 2025">
+                            <div class="certificate-overlay">
+                                <a href="assets/certificates/pitch perfect.png" data-lightbox="certificates" data-title="Pitch Perfect 2025 - College of Engineering and Technology, Akola">
+                                    <i class="fas fa-search-plus"></i>
+                                </a>
+                                <a href="assets/certificates/pitch perfect.png" download class="certificate-download">
+                                    <i class="fas fa-download"></i>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="certificate-info">
+                            <h3>Pitch Perfect 2025</h3>
+                            <p class="certificate-org">College of Engineering & Technology, Akola</p>
+                            <p class="certificate-desc">Certificate of Participation in Pitch Perfect 2025 organized by College of Engineering and Technology, Akola as Team DR.</p>
+                            <div class="certificate-meta">
+                                <span class="certificate-grade"><i class="fas fa-trophy"></i> Participation</span>
+                                <span class="certificate-date"><i class="far fa-calendar"></i> 2025</span>
+                            </div>
+                            <div class="certificate-tags">
+                                <span class="tag">Hackathon</span>
+                                <span class="tag">Team DR</span>
+                                <span class="tag">Pitching</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Certificate 13: National Entrepreneurship Challenge -->
+                <div class="gallery-item" data-category="hackathon">
+                    <div class="certificate-card full">
+                        <div class="certificate-img">
+                            <img src="assets/certificates/National Entrepreneurship Challenge 2025.png" alt="National Entrepreneurship Challenge">
+                            <div class="certificate-overlay">
+                                <a href="assets/certificates/National Entrepreneurship Challenge 2025.png" data-lightbox="certificates" data-title="National Entrepreneurship Challenge 2025 - College of Engineering and Technology, Akola">
+                                    <i class="fas fa-search-plus"></i>
+                                </a>
+                                <a href="assets/certificates/National Entrepreneurship Challenge 2025.png" download class="certificate-download">
+                                    <i class="fas fa-download"></i>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="certificate-info">
+                            <h3>National Entrepreneurship Challenge</h3>
+                            <p class="certificate-org">College of Engineering & Technology, Akola</p>
+                            <p class="certificate-desc">Certificate of Participation in Round 1 of National Entrepreneurship Challenge 2025 as Team DR.</p>
+                            <div class="certificate-meta">
+                                <span class="certificate-grade"><i class="fas fa-trophy"></i> Round 1</span>
+                                <span class="certificate-date"><i class="far fa-calendar"></i> 2025</span>
+                            </div>
+                            <div class="certificate-tags">
+                                <span class="tag">Entrepreneurship</span>
+                                <span class="tag">Team DR</span>
+                                <span class="tag">Business Challenge</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Certificate 14: Infiltrix -->
+                <div class="gallery-item" data-category="hackathon">
+                    <div class="certificate-card full">
+                        <div class="certificate-img">
+                            <img src="assets/certificates/infiltrix.png" alt="Infiltrix - Code, Clues & Chaos">
+                            <div class="certificate-overlay">
+                                <a href="assets/certificates/infiltrix.png" data-lightbox="certificates" data-title="Infiltrix - Code, Clues & Chaos by Grey Cell of B.L.I.T.Z.">
+                                    <i class="fas fa-search-plus"></i>
+                                </a>
+                                <a href="assets/certificates/infiltrix.png" download class="certificate-download">
+                                    <i class="fas fa-download"></i>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="certificate-info">
+                            <h3>Infiltrix - Code, Clues & Chaos</h3>
+                            <p class="certificate-org">Grey Cell of B.L.I.T.Z.</p>
+                            <p class="certificate-desc">Certificate of Participation in Infiltrix - Code, Clues & Chaos organized by International School of Business & Media, Pune.</p>
+                            <div class="certificate-meta">
+                                <span class="certificate-grade"><i class="fas fa-trophy"></i> Participation</span>
+                                <span class="certificate-date"><i class="far fa-calendar"></i> 2025</span>
+                            </div>
+                            <div class="certificate-tags">
+                                <span class="tag">Hackathon</span>
+                                <span class="tag">Grey Cell</span>
+                                <span class="tag">ISBM Pune</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Certificate 15: NURCLM Detailed Certificate -->
+                <div class="gallery-item" data-category="web">
+                    <div class="certificate-card full">
+                        <div class="certificate-img">
+                            <img src="assets/certificates/web development 2.jpeg" alt="NURCLM Detailed Certificate">
+                            <div class="certificate-overlay">
+                                <a href="assets/certificates/web development 2.jpeg" data-lightbox="certificates" data-title="NURCLM Web Design - Detailed Marks Certificate">
+                                    <i class="fas fa-search-plus"></i>
+                                </a>
+                                <a href="assets/certificates/web development 2.jpeg" download class="certificate-download">
+                                    <i class="fas fa-download"></i>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="certificate-info">
+                            <h3>Web Design - Detailed Marks</h3>
+                            <p class="certificate-org">NURCLM (National Urban Rural Computer Literacy Mission)</p>
+                            <p class="certificate-desc">Detailed marks statement showing performance in Web Design course with subjects including HTML, CSS, JavaScript, and web development fundamentals.</p>
+                            <div class="certificate-meta">
+                                <span class="certificate-grade"><i class="fas fa-star"></i> Grade A (84.58%)</span>
+                                <span class="certificate-date"><i class="far fa-calendar"></i> July 2024</span>
+                            </div>
+                            <div class="certificate-tags">
+                                <span class="tag">Web Design</span>
+                                <span class="tag">HTML</span>
+                                <span class="tag">CSS</span>
+                                <span class="tag">JavaScript</span>
+                                <span class="tag">Marksheet</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Summary Section -->
+            <div class="certificates-summary">
+                <h3>Achievements Summary</h3>
+                <div class="summary-grid">
+                    <div class="summary-item">
+                        <i class="fas fa-laptop-code"></i>
+                        <h4>Web Development</h4>
+                        <p>2 Professional Certifications</p>
+                    </div>
+                    <div class="summary-item">
+                        <i class="fas fa-trophy"></i>
+                        <h4>Hackathons</h4>
+                        <p>10+ National Level Participations</p>
+                    </div>
+                    <div class="summary-item">
+                        <i class="fas fa-graduation-cap"></i>
+                        <h4>Online Courses</h4>
+                        <p>4+ Course Completions</p>
+                    </div>
+                    <div class="summary-item">
+                        <i class="fas fa-users"></i>
+                        <h4>Teamwork</h4>
+                        <p>Active in CodeWave & Team DR</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 Riya Garg. All Rights Reserved.</p>
+            <div class="footer-links">
+                <a href="index.html">Home</a> | 
+                <a href="projects.html">Projects</a> | 
+                <a href="certificates.html">Certificates</a> | 
+                <a href="index.html#contact">Contact</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.4/js/lightbox.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

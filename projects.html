@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Projects | Riya Garg</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <a href="index.html">Riya Garg</a>
+            </div>
+            <div class="nav-menu">
+                <a href="index.html">Home</a>
+                <a href="projects.html" class="active">Projects</a>
+                <a href="certificates.html">Certificates</a>
+                <a href="index.html#contact">Contact</a>
+            </div>
+            <button class="nav-toggle">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Projects Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>My Projects Portfolio</h1>
+            <p>A showcase of my web development projects, from simple applications to complex interactive websites</p>
+            <div class="page-stats">
+                <div class="stat-item">
+                    <span class="stat-number">5+</span>
+                    <span class="stat-label">Total Projects</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">6+</span>
+                    <span class="stat-label">Web Apps</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">3+</span>
+                    <span class="stat-label">Games</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">100%</span>
+                    <span class="stat-label">Open Source</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Filter -->
+    <section class="projects-filter">
+        <div class="container">
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">All Projects</button>
+                <button class="filter-btn" data-filter="web">Web Apps</button>
+                <button class="filter-btn" data-filter="game">Games</button>
+                <button class="filter-btn" data-filter="tool">Tools</button>
+                <button class="filter-btn" data-filter="dashboard">Dashboards</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Gallery -->
+    <section class="projects-gallery">
+        <div class="container">
+            <div class="gallery-grid">
+                <!-- Project 1: Typing Speed Test -->
+                <div class="project-item" data-category="tool">
+                    <div class="project-card detailed">
+                        <div class="project-img">
+                            <div class="project-img-placeholder">
+                                <i class="fas fa-keyboard"></i>
+                            </div>
+                            <div class="project-badge">Featured</div>
+                        </div>
+                        <div class="project-content">
+                            <h3>Typing Speed Test</h3>
+                            <p class="project-description">
+                                A comprehensive typing speed testing application that measures words per minute (WPM), 
+                                accuracy, and provides detailed analytics. Features include multiple difficulty levels, 
+                                real-time feedback, and progress tracking with beautiful visualizations.
+                            </p>
+                            <div class="project-tech">
+                                <span class="tech-tag">HTML5</span>
+                                <span class="tech-tag">CSS3</span>
+                                <span class="tech-tag">JavaScript</span>
+                                <span class="tech-tag">Local Storage</span>
+                            </div>
+                            <div class="project-features">
+                                <h4>Key Features:</h4>
+                                <ul>
+                                    <li>Real-time WPM and accuracy calculation</li>
+                                    <li>Multiple difficulty levels with timed tests</li>
+                                    <li>Progress tracking with performance charts</li>
+                                    <li>Responsive design for all devices</li>
+                                </ul>
+                            </div>
+                            <div class="project-links">
+                        
+                                <a href="https://rgarg1928.github.io/typing-speed/" target="_blank" class="project-link btn-demo">
+                                    <i class="fas fa-external-link-alt"></i> Live Demo
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2: To-Do List -->
+                <div class="project-item" data-category="tool">
+                    <div class="project-card detailed">
+                        <div class="project-img">
+                            <div class="project-img-placeholder">
+                                <i class="fas fa-tasks"></i>
+                            </div>
+                            <div class="project-badge">Productivity</div>
+                        </div>
+                        <div class="project-content">
+                            <h3>Advanced To-Do List</h3>
+                            <p class="project-description">
+                                A feature-rich task management application with categorization, priority 
+                                levels, due dates, and persistent storage. Helps users organize their 
+                                tasks efficiently with drag-and-drop functionality and smart filters.
+                            </p>
+                            <div class="project-tech">
+                                <span class="tech-tag">JavaScript</span>
+                                <span class="tech-tag">Local Storage</span>
+                                <span class="tech-tag">Drag & Drop</span>
+                                <span class="tech-tag">Date Handling</span>
+                            </div>
+                            <div class="project-features">
+                                <h4>Key Features:</h4>
+                                <ul>
+                                    <li>Create, edit, delete tasks with categories</li>
+                                    <li>Priority levels and due dates with reminders</li>
+                                    <li>Drag and drop reorganization</li>
+                                    <li>Persistent data storage across sessions</li>
+                                </ul>
+                            </div>
+                            <div class="project-links">
+                               
+                                <a href="https://rgarg1928.github.io/to-do-list/" target="_blank" class="project-link btn-demo">
+                                    <i class="fas fa-external-link-alt"></i> Live Demo
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3: Sudoku Game -->
+                <div class="project-item" data-category="game">
+                    <div class="project-card detailed">
+                        <div class="project-img">
+                            <div class="project-img-placeholder">
+                                <i class="fas fa-th-large"></i>
+                            </div>
+                            <div class="project-badge">Interactive</div>
+                        </div>
+                        <div class="project-content">
+                            <h3>Sudoku Game</h3>
+                            <p class="project-description">
+                                A fully-featured Sudoku puzzle game with multiple difficulty levels, 
+                                intelligent solving algorithms, and a sleek user interface. Includes 
+                                hint system, timer, score tracking, and puzzle validation.
+                            </p>
+                            <div class="project-tech">
+                                <span class="tech-tag">JavaScript</span>
+                                <span class="tech-tag">CSS Grid</span>
+                                <span class="tech-tag">Algorithm</span>
+                                <span class="tech-tag">Game Logic</span>
+                            </div>
+                            <div class="project-features">
+                                <h4>Key Features:</h4>
+                                <ul>
+                                    <li>4 difficulty levels (Easy to Expert)</li>
+                                    <li>Auto-check and hint system for assistance</li>
+                                    <li>Puzzle generator with unique solutions</li>
+                                    <li>Save/load game functionality</li>
+                                </ul>
+                            </div>
+                            <div class="project-links">
+                                
+                                <a href="https://rgarg1928.github.io/sudoku/" target="_blank" class="project-link btn-demo">
+                                    <i class="fas fa-external-link-alt"></i> Live Demo
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 4: Tic Tac Toe -->
+                <div class="project-item" data-category="game">
+                    <div class="project-card detailed">
+                        <div class="project-img">
+                            <div class="project-img-placeholder">
+                                <i class="fas fa-times-circle"></i>
+                            </div>
+                            <div class="project-badge">AI Included</div>
+                        </div>
+                        <div class="project-content">
+                            <h3>Tic Tac Toe with AI</h3>
+                            <p class="project-description">
+                                Classic Tic Tac Toe game with multiple modes including Player vs Player, 
+                                Player vs Computer (with 3 difficulty levels), and score tracking. 
+                                Features smooth animations and an unbeatable AI opponent.
+                            </p>
+                            <div class="project-tech">
+                                <span class="tech-tag">JavaScript</span>
+                                <span class="tech-tag">Minimax Algorithm</span>
+                                <span class="tech-tag">Responsive Design</span>
+                                <span class="tech-tag">Game AI</span>
+                            </div>
+                            <div class="project-features">
+                                <h4>Key Features:</h4>
+                                <ul>
+                                    <li>Unbeatable AI using Minimax algorithm</li>
+                                    <li>3 AI difficulty levels (Easy, Medium, Hard)</li>
+                                    <li>Score tracking and win statistics</li>
+                                    <li>Smooth animations and visual effects</li>
+                                </ul>
+                            </div>
+                            <div class="project-links">
+                             
+                                <a href="https://rgarg1928.github.io/tic-tac-toe/" target="_blank" class="project-link btn-demo">
+                                    <i class="fas fa-external-link-alt"></i> Live Demo
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 5: Student Result Dashboard -->
+                <div class="project-item" data-category="dashboard">
+                    <div class="project-card detailed">
+                        <div class="project-img">
+                            <div class="project-img-placeholder">
+                                <i class="fas fa-chart-line"></i>
+                            </div>
+                            
+                            <div class="project-badge">Analytics</div>
+                        </div>
+                        <div class="project-content">
+                            <h3>Student Result Dashboard</h3>
+                            <p class="project-description">
+                                A comprehensive dashboard for tracking and visualizing student academic performance. 
+                                Features include grade analysis, progress tracking, and interactive charts for 
+                                detailed performance insights across multiple subjects.
+                            </p>
+                            <div class="project-tech">
+                                <span class="tech-tag">JavaScript</span>
+                                <span class="tech-tag">Chart.js</span>
+                                <span class="tech-tag">Data Visualization</span>
+                                <span class="tech-tag">Bootstrap</span>
+                            </div>
+                            <div class="project-features">
+                                <h4>Key Features:</h4>
+                                <ul>
+                                    <li>Interactive charts and graphs for performance analysis</li>
+                                    <li>Subject-wise grade distribution visualization</li>
+                                    <li>Progress tracking over semesters</li>
+                                    <li>Responsive dashboard design</li>
+                                </ul>
+                            </div>
+                            
+                                <a href="https://rgarg1928.github.io/student-result-dashboard/" target="_blank" class="project-link btn-demo">
+                                    <i class="fas fa-external-link-alt"></i> Live Demo
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 6: Stone Paper Scissor -->
+                <div class="project-item" data-category="game">
+                    <div class="project-card detailed">
+                        <div class="project-img">
+                            <div class="project-img-placeholder">
+                                <i class="fas fa-hand-rock"></i>
+                            </div>
+                            <div class="project-badge">Fun Game</div>
+                        </div>
+                        <div class="project-content">
+                            <h3>Stone Paper Scissor</h3>
+                            <p class="project-description">
+                                A modern implementation of the classic Stone Paper Scissor game with 
+                                interactive animations, score tracking, and multiple game modes. 
+                                Features include player vs computer and tournament modes.
+                            </p>
+                            <div class="project-tech">
+                                <span class="tech-tag">JavaScript</span>
+                                <span class="tech-tag">CSS Animations</span>
+                                <span class="tech-tag">Game Logic</span>
+                                <span class="tech-tag">Responsive Design</span>
+                            </div>
+                            <div class="project-features">
+                                <h4>Key Features:</h4>
+                                <ul>
+                                    <li>Interactive animations for game moves</li>
+                                    <li>Score tracking and win/loss statistics</li>
+                                    <li>Multiple game modes and difficulty levels</li>
+                                    <li>Clean and engaging user interface</li>
+                                </ul>
+                            </div>
+                            <div class="project-links">
+                              
+                                <a href="https://rgarg1928.github.io/stone-paper-scissor/" target="_blank" class="project-link btn-demo">
+                                    <i class="fas fa-external-link-alt"></i> Live Demo
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 7: Restaurant Landing Page -->
+                <div class="project-item" data-category="web">
+                    <div class="project-card detailed">
+                        <div class="project-img">
+                            <div class="project-img-placeholder">
+                                <i class="fas fa-utensils"></i>
+                            </div>
+                            <div class="project-badge">Responsive</div>
+                        </div>
+                        <div class="project-content">
+                            <h3>Restaurant Landing Page</h3>
+                            <p class="project-description">
+                                A fully responsive restaurant website with online menu, reservation system, 
+                                gallery, and contact form. Built with a modern, clean design that works 
+                                perfectly on all devices with smooth animations and user-friendly navigation.
+                            </p>
+                            <div class="project-tech">
+                                <span class="tech-tag">HTML5</span>
+                                <span class="tech-tag">CSS3</span>
+                                <span class="tech-tag">Bootstrap</span>
+                                <span class="tech-tag">JavaScript</span>
+                                <span class="tech-tag">Responsive Design</span>
+                            </div>
+                            <div class="project-features">
+                                <h4>Key Features:</h4>
+                                <ul>
+                                    <li>Fully responsive design for all screen sizes</li>
+                                    <li>Interactive online menu with categories</li>
+                                    <li>Reservation system with form validation</li>
+                                    <li>Image gallery and customer reviews section</li>
+                                </ul>
+                            </div>
+                            <div class="project-links">
+                                
+                                <a href="https://rgarg1928.github.io/Restaurent-landing-page/" target="_blank" class="project-link btn-demo">
+                                    <i class="fas fa-external-link-alt"></i> Live Demo
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 8: Career Guidance Bot -->
+                <div class="project-item" data-category="web">
+                    <div class="project-card detailed">
+                        <div class="project-img">
+                            <div class="project-img-placeholder">
+                                <i class="fas fa-robot"></i>
+                            </div>
+                            <div class="project-badge">AI Assistant</div>
+                        </div>
+                        <div class="project-content">
+                            <h3>Career Guidance Bot</h3>
+                            <p class="project-description">
+                                An intelligent career guidance chatbot that helps students and professionals 
+                                make informed career decisions. Provides personalized recommendations based 
+                                on skills, interests, and market trends with interactive Q&A interface.
+                            </p>
+                            <div class="project-tech">
+                                <span class="tech-tag">JavaScript</span>
+                                <span class="tech-tag">Chat Interface</span>
+                                <span class="tech-tag">AI Logic</span>
+                                <span class="tech-tag">Responsive Design</span>
+                            </div>
+                            <div class="project-features">
+                                <h4>Key Features:</h4>
+                                <ul>
+                                    <li>Interactive chatbot interface for career guidance</li>
+                                    <li>Personalized career recommendations</li>
+                                    <li>Skill assessment and gap analysis</li>
+                                    <li>Responsive design with modern UI</li>
+                                </ul>
+                            </div>
+                            <div class="project-links">
+                                
+                                <a href="https://rgarg1928.github.io/Career-guidance-bot/" target="_blank" class="project-link btn-demo">
+                                    <i class="fas fa-external-link-alt"></i> Live Demo
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- GitHub Stats -->
+            <div class="github-stats">
+                <h3>GitHub Activity</h3>
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <i class="fab fa-github"></i>
+                        <h4>Total Repositories</h4>
+                        <p class="stat-number">8+</p>
+                        <p class="stat-desc">Open Source Projects</p>
+                    </div>
+                    <div class="stat-card">
+                        <i class="fas fa-code"></i>
+                        <h4>Technologies</h4>
+                        <p class="stat-number">5+</p>
+                        <p class="stat-desc">Languages & Frameworks</p>
+                    </div>
+                    <div class="stat-card">
+                        <i class="fas fa-laptop-code"></i>
+                        <h4>Project Types</h4>
+                        <p class="stat-number">4+</p>
+                        <p class="stat-desc">Web Apps, Games & Tools</p>
+                    </div>
+                    <div class="stat-card">
+                        <i class="fas fa-globe"></i>
+                        <h4>Live Demos</h4>
+                        <p class="stat-number">100%</p>
+                        <p class="stat-desc">Projects Hosted on GitHub Pages</p>
+                    </div>
+                </div>
+                <div class="github-profile">
+                    <a href="https://github.com/rgarg1928" target="_blank" class="btn btn-primary">
+                        <i class="fab fa-github"></i> View My GitHub Profile
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 Riya Garg. All Rights Reserved.</p>
+            <div class="footer-links">
+                <a href="index.html">Home</a> | 
+                <a href="projects.html">Projects</a> | 
+                <a href="certificates.html">Certificates</a> | 
+                <a href="index.html#contact">Contact</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
